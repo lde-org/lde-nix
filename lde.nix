@@ -9,19 +9,19 @@ let
   platform_attrs = {
     "aarch64-darwin" = {
       url = "https://github.com/lde-org/lde/releases/download/nightly/lde-macos-aarch64.zip";
-      sha256 = "067ybmfcvmavl2y617fy2jc0wnj0m403d4xfp0vn5ddy5g9j2w7n";
+      sha256 = "165fmxng5rjqv01f8440z38xi8gzzpz3q4avpf1h4ikzcvpdvpfx";
     };
     "x86_64-darwin" = {
       url = "https://github.com/lde-org/lde/releases/download/nightly/lde-macos-x86-64.zip";
-      sha256 = "1sa1wfkykyx4kb7cicljlfri2wr3v0x37nb2pxn98v6c8hnrphkc";
+      sha256 = "0d8a26g1fx4nq5b9g11cwppcxysgcrbpxg9jram0yx5g8ww6b9wz";
     };
     "aarch64-linux" = {
       url = "https://github.com/lde-org/lde/releases/download/nightly/lde-linux-aarch64.zip";
-      sha256 = "1gsg7kg1aadq5qb4kbj44sic3m4x16q5sgsa39x36zxvssrhsr7f";
+      sha256 = "149bvslqlncy1ccmjbncpg0fb4387b4axans3ia41smcf44skw6l";
     };
     "x86_64-linux" = {
       url = "https://github.com/lde-org/lde/releases/download/nightly/lde-linux-x86-64.zip";
-      sha256 = "07134xhi654237ifva6m0wk1jn0vw8lc98vlj3814kc2mqim1l8l";
+      sha256 = "1zcm558n34dnsdr4vrm12h38l87d4vyqdfr7jgjyq3an8si2pk2d";
     };
   };
   # GENERATED VERSION CONTROL - END
