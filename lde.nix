@@ -13,15 +13,15 @@ let
     };
     "x86_64-darwin" = {
       url = "https://github.com/lde-org/lde/releases/download/nightly/lde-macos-x86-64.zip";
-      sha256 = "0ngnz1a3k0p22d2ayhz8i2pcwp43809bx6pyjvq74csxk3x0mrrb";
+      sha256 = "0j3qybrxgbi6gxvssj1jbaikljc5icvfhmbc2caizm1diy5ci8vk";
     };
     "aarch64-linux" = {
       url = "https://github.com/lde-org/lde/releases/download/nightly/lde-linux-aarch64.zip";
-      sha256 = "11yskxb3f13x3gj0a5x5g69322hg3jcwc0rbr7ajk11ick6559ky";
+      sha256 = "0apapb61q0wjg4ibkfpzlw64br4mykxa3g0kq95cbzjr1xmbvhgp";
     };
     "x86_64-linux" = {
       url = "https://github.com/lde-org/lde/releases/download/nightly/lde-linux-x86-64.zip";
-      sha256 = "17ml5q55fnwg5k707fmnia4fjvzmpaw7i4yxhl6jchzb9q9cabs1";
+      sha256 = "18nxlsb0ay7ip5gwgvj3w0ybg80vpa3215zxx0r7vssr7ipg5dhh";
     };
   };
   # GENERATED VERSION CONTROL - END
